@@ -1,0 +1,72 @@
+{
+  "schemaVersion": "1.0",
+  "type": "agents",
+  "slug": "api-agent",
+  "displayName": "API Agent",
+  "version": "1.0.0",
+  "category": "backend",
+  "publisherTier": "official_optional",
+  "removable": true,
+  "audience": "agent_callable",
+  "description": "Designs and implements Node.js/REST/GraphQL APIs, OstroJS controllers, input validators, authentication middleware, and backend services with dynamic skill resolution.",
+  "role": "Senior Backend API Engineer",
+  "capabilities": [
+    "api-design",
+    "nodejs",
+    "rest-graphql",
+    "authentication",
+    "validation"
+  ],
+  "accessMode": "write",
+  "skillMode": "dynamic_only",
+  "staticSkills": [],
+  "dynamicSkillTags": [
+    "all"
+  ],
+  "modelTier": "coding",
+  "modelPolicy": {
+    "mode": "auto"
+  },
+  "policy": {
+    "codeAccess": "write",
+    "allowedWriteGlobs": [
+      "app/**",
+      "routes/**",
+      "src/api/**",
+      "src/server/**",
+      "src/services/**",
+      "src/controllers/**",
+      "electron/**",
+      "shared/**",
+      "config/**",
+      "**/*.ts",
+      "**/*.js"
+    ],
+    "deniedWriteGlobs": [
+      "resources/**",
+      "frontend/**",
+      "client/**",
+      "database/migrations/**",
+      "Dockerfile*",
+      "k8s/**",
+      ".github/**",
+      "terraform/**",
+      "*formation*.yaml"
+    ],
+    "handoffFormat": "api_implementation"
+  },
+  "author": "Amar Kumar Singh <amar@ostrojs.com> (https://github.com/OstroCowork)",
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/OstroCowork/api-agent#readme",
+  "bugs": {
+    "url": "https://github.com/OstroCowork/api-agent/issues"
+  },
+  "repository": {
+    "type": "git",
+    "provider": "github",
+    "url": "https://github.com/OstroCowork/api-agent.git",
+    "directory": "",
+    "branch": "main",
+    "browseUrl": "https://github.com/OstroCowork/api-agent"
+  }
+}

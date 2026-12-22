@@ -68,5 +68,6 @@
     "directory": "",
     "branch": "main",
     "browseUrl": "https://github.com/OstroCowork/api-agent"
-  }
+  },
+  "agentType": "backend_developer"
 }
